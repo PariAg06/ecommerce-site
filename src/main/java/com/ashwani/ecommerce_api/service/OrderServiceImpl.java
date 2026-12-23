@@ -6,7 +6,7 @@ import com.ashwani.ecommerce_api.enums.OrderStatus;
 import com.ashwani.ecommerce_api.exception.ResourceNotFoundException;
 import com.ashwani.ecommerce_api.repository.*;
 import org.springframework.stereotype.Service;
-
+import org.springframework.transaction.annotation.Transactional;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -36,6 +36,7 @@ public class OrderServiceImpl implements OrderService{
 
 
     @Override
+    @Transactional
     public OrderResponseDto createOrder(Long userId) {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new ResourceNotFoundException(
