@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f6f4ef"><title>Atelier — Everyday essentials</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="announcement">Complimentary shipping on orders over ₹2,000 <span>✦</span> Thoughtfully chosen, made to last</div>
+<header class="header">
+ <a class="brand" href="#" aria-label="Atelier home">atelier<span>.</span></a>
+ <nav><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#footer">Contact</a></nav>
+ <div class="head-actions"><button id="accountBtn" class="text-btn">Sign in</button><button id="ordersBtn" class="text-btn">Orders</button><button id="cartBtn" class="cart-btn">Bag <span id="cartCount">0</span></button><button class="menu-btn" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">THE EVERYDAY EDIT · 2026</p><h1>Make room for<br><em>the meaningful.</em></h1><p class="hero-sub">Considered pieces for everyday living. Discover objects that bring a little more intention to the ordinary.</p><a class="dark-btn" href="#shop">Explore the collection <span>↗</span></a><div class="hero-note">A slower kind of shopping <span>—</span> better by design.</div></div>
+ <div class="hero-art"><div class="art-circle"></div><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1100&q=85" alt="Minimal warm-toned interior"><div class="art-label">OBJECTS WITH<br>INTENTION <b>✳</b></div></div>
+</section>
+<section class="ticker"><span>LESS, BUT BETTER</span><i>✳</i><span>MADE FOR YOUR EVERYDAY</span><i>✳</i><span>FIND YOUR FOREVER PIECE</span><i>✳</i><span>LESS, BUT BETTER</span></section>
+<section id="shop" class="shop section-wrap">
+ <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your <em>favourite.</em></h2></div><p class="muted">Useful things. Beautifully considered.</p></div>
+ <div class="shop-tools"><div id="categories" class="categories"><button class="chip active" data-category="all">All pieces</button></div><label class="search"><span>⌕</span><input id="searchInput" placeholder="Search the collection…" type="search"></label></div>
+ <div id="productGrid" class="product-grid"><div class="loading">Gathering the collection…</div></div>
+</section>
+<section id="story" class="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="Calm natural living space"></div><div class="story-copy"><p class="eyebrow">A NOTE ON LIVING WELL</p><h2>Good things<br>have a way of<br><em>staying.</em></h2><p>We believe the best pieces earn their place. Explore a thoughtful edit of everyday essentials, chosen for their form, function and lasting appeal.</p><a href="#shop" class="under-link">Discover the edit ↗</a></div></section>
+<section class="promise"><div><span>01</span><h3>Thoughtful choices</h3><p>Pieces selected with care, not clutter.</p></div><div><span>02</span><h3>Made for everyday</h3><p>Design that works as beautifully as it looks.</p></div><div><span>03</span><h3>Here to stay</h3><p>Favourites you'll reach for, again and again.</p></div></section>
+</main>
+<footer id="footer"><a class="brand" href="#">atelier<span>.</span></a><p>Make everyday a little more considered.</p><small>© 2026 Atelier. A little more intentional.</small></footer>
+<div id="overlay" class="overlay hidden"></div>
+<aside id="cartDrawer" class="drawer"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="drawer-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><p class="muted tiny">Shipping and taxes calculated at checkout.</p><button id="checkoutBtn" class="dark-btn full">Continue to checkout <span>↗</span></button></div></aside>
+<div id="modal" class="modal hidden"><button class="close modal-close" data-close>×</button><div id="modalContent"></div></div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
